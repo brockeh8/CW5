@@ -1,0 +1,99 @@
+.App {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #e0ecff);
+    min-height: 100vh;
+    padding: 30px;
+    color: #1f2937;
+}
+
+.hero-card {
+    background-color: #ffffff;
+    max-width: 650px;
+    margin: 0 auto 20px auto;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    margin-bottom: 8px;
+    color: #111827;
+}
+
+.card {
+    background-color: #ffffff;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.wide-card {
+    max-width: 600px;
+}
+
+.count {
+    font-size: 36px;
+    font-weight: bold;
+    color: #2563eb;
+    margin: 12px 0;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+.small-text {
+    color: #4b5563;
+    margin-top: -5px;
+}
+
+.controls {
+    margin: 18px 0;
+}
+
+input,
+select {
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.produce-list {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 16px;
+}
+
+.produce-list li {
+    background-color: #eef2ff;
+    margin: 10px auto;
+    padding: 12px 14px;
+    border-radius: 10px;
+    max-width: 360px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tag {
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+}
